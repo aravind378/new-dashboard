@@ -1,0 +1,650 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ADMIN DASHBOARD</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <script src="https://kit.fontawesome.com/4b4d66f7f6.js" crossorigin="anonymous"></script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-4Q6Gf2aSP4eDXB8Miphtr37CMZZQ5oXLH2yaXMJ2w8e2ZtHTl7GptT4jmndRuHDT" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js" integrity="sha384-j1CDi7MgGQ12Z7Qab0qlWQ/Qqz24Gc6BM0thvEMVjHnfYGF0rmFCozFSxQBxwHKO" crossorigin="anonymous"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
+</head>
+<body>
+
+
+
+
+<!-- navbar start -->
+  <div class="mobileviewnav">
+        <nav class="navbar">
+        <div class="container-fluid">
+            <!-- <a class="navbar-brand" href="#"><img src="../images/main-logo.webp" alt="" width="50px"></a> -->
+             <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar-1" aria-controls="offcanvasNavbar-1" aria-label="Toggle navigation">
+            <img src="./Images/menubar-1.png" alt="" class="left-menubar">
+            </button>
+            <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasNavbar-1" aria-labelledby="offcanvasNavbarLabel-1">
+            <div class="offcanvas-header">
+                <img src="./Images/three.png" alt="">
+
+                <!-- <h5 class="offcanvas-title" id="offcanvasNavbarLabel-1">Dashboard</h5> -->
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+            <div class="offcanvas-body">
+
+              <!-- <div class="logo">
+                <img src="./Images/three.png" alt="">
+              </div> -->
+
+               <div class="first-box">
+
+                
+
+                <div class="sub-first-box" id="mobile-dashboard">
+                  <div class="sub-first-box-image">
+                  <img src="./Images/dashboard -blue.png" alt="">
+                  </div>
+                  <p> Dashboard</p>
+                </div>
+
+                <div class="sub-first-box" id="" onclick="window.location.href=''">
+                  <div class="sub-first-box-image">
+                  <img src="./Images/video-lesson.png" alt="">
+                  </div>
+                  <p> Activities</p>
+                </div>
+
+                <div class="sub-first-box" id="" onclick="window.location.href=''">
+                  <div class="sub-first-box-image">
+                  <img src="./Images/inbox.png" alt="">
+                  </div>
+                  <p> Inbox</p>
+                </div>
+
+                
+
+                <div class="sub-first-box" id="" onclick="window.location.href=''">
+                  <div class="sub-first-box-image">
+                  <img src="./Images/task-black.png" alt="">
+                  </div>
+                  <p> Accounts</p>
+                </div>
+
+                <div class="sub-first-box" id="" onclick="window.location.href=''">
+                  <div class="sub-first-box-image">
+                  <img src="./Images/group-users.png" alt="">
+                  </div>
+                  <p> System</p>
+                </div>
+
+              </div>
+
+
+
+              <div class="sub-right-child-top-2-1">
+
+                  <div class="up-down">
+                      <div class="up-down-1">
+                        <p class="total-pur">Total Purchases</p>
+                        <p class="pay-amount">$9,150</p>
+                      </div>
+
+                      <div class="up-down-2">
+                        <p class="percentage positive">+10% 🡱</p>
+                        <p class="previous">Previous 60 Days</p>
+                      </div>
+                  </div>
+
+                  <div class="up-down">
+                      <div class="up-down-1">
+                        <p class="total-pur">28 Days Revenue</p>
+                        <p class="pay-amount">$4,150</p>
+                      </div>
+
+                      <div class="up-down-2">
+                        <p class="percentage negative">+8.6% 🡳</p>
+                        <p class="previous">Previous 28 Days</p>
+                      </div>
+                  </div>
+
+                  <div class="up-down">
+                      <div class="up-down-1">
+                        <p class="total-pur">Orders Aount</p>
+                        <p class="pay-amount">$28,576</p>
+                      </div>
+
+                      <div class="up-down-2">
+                        <p class="percentage negative">+8.6% 🡳</p>
+                        <p class="previous">Last 90 Days</p>
+                      </div>
+                  </div>
+
+                  <div class="up-down">
+                      <div class="up-down-1">
+                        <p class="total-pur">Total Orders</p>
+                        <p class="pay-amount">6790</p>
+                      </div>
+
+                      <div class="up-down-2">
+                        <p class="percentage"></p>
+                        <p class="previous">Last 60 Days</p>
+                      </div>
+                  </div>
+
+                </div>
+
+              
+
+              
+            </div>
+          </div>
+
+
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+            <img src="./Images/menubar-2.png" alt="" class="left-menubar">
+            </button>
+            <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+            <div class="offcanvas-header">
+                <h5 class="offcanvas-title" id="offcanvasNavbarLabel"><img src="../images/main-logo.webp" alt="" width="80px"></h5>
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+            <div class="offcanvas-body">
+
+
+            
+            <div class="activities">
+                <h3>Activities</h3>
+
+                <div class="activity">
+                    <p><strong>Ahtisham Niaz</strong> Changed his picture</p>
+                    <div class="activity-details">
+                        <span>June 25, 2023 Thursday</span>
+                        <span>12:34 am</span>
+                    </div>
+                </div>
+
+                <div class="activity">
+                    <p><strong>Ahtisham Niaz</strong> Changed his Account no.</p>
+                    <div class="activity-details">
+                        <span>June 25, 2023 Thursday</span>
+                        <span>12:34 am</span>
+                    </div>
+                </div>
+
+                <div class="activity">
+                    <p><strong>Ahtisham Niaz</strong> Changed his picture</p>
+                    <div class="activity-details">
+                        <span>June 25, 2023 Thursday</span>
+                        <span>12:34 am</span>
+                    </div>
+                </div>
+
+                <div class="activity">
+                    <p><strong>Ahtisham Niaz</strong> Changed his picture</p>
+                    <div class="activity-details">
+                        <span>June 25, 2023 Thursday</span>
+                        <span>12:34 am</span>
+                    </div>
+                </div>
+
+                <div class="activity">
+                    <p><strong>Ahtisham Niaz</strong> Changed his picture</p>
+                    <div class="activity-details">
+                        <span>June 25, 2023 Thursday</span>
+                        <span>12:34 am</span>
+                    </div>
+                </div>
+
+                <div class="activity">
+                    <p><strong>Ahtisham Niaz</strong> Changed his picture</p>
+                    <div class="activity-details">
+                        <span>June 25, 2023 Thursday</span>
+                        <span>12:34 am</span>
+                    </div>
+                </div>
+            </div>
+
+              
+
+              
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </nav>
+  </div>
+<!-- navbar end -->
+
+
+
+  <!-- parent start -->
+  <div class="parent">
+
+    <!-- child 1 start  -->
+    <div class="child-1">
+
+      <!-- left chld 1 start  -->
+      <div class="left-child-1">
+
+        <!-- sub left child 1 start  -->
+        <div class="sub-left-child-1">
+
+          <div class="logo">
+            <img src="./Images/three.png" alt="">
+          </div>
+
+          <div class="first-box">
+
+            
+            <div class="sub-first-box" id="dashboard">
+              <div class="sub-first-box-image">
+              <img src="./Images/dashboard -blue.png" alt="">
+              </div>
+              <p> Dashboard</p>
+            </div>
+
+            <div class="sub-first-box" id="notification" onclick="window.location.href=''">
+              <div class="sub-first-box-image">
+              <img src="./Images/video-lesson.png" alt="">
+              </div>
+              <p> Activities</p>
+            </div>
+
+            <div class="sub-first-box" id="attendance" onclick="window.location.href=''">
+              <div class="sub-first-box-image">
+              <img src="./Images/inbox.png" alt="">
+              </div>
+              <p> Inbox</p>
+            </div>
+
+            <div class="sub-first-box" id="eod" onclick="window.location.href=''">
+              <div class="sub-first-box-image">
+              <img src="./Images/task-black.png" alt="">
+              </div>
+              <p> Accounts</p>
+            </div>
+
+            <div class="sub-first-box" id="profile" onclick="window.location.href=''">
+              <div class="sub-first-box-image">
+              <img src="./Images/group-users.png" alt="">
+              </div>
+              <p> System</p>
+            </div>
+
+          </div>
+
+        </div>
+        <!-- sub left child 1 end -->
+
+      </div>
+      <!-- left child 1 end -->
+
+
+
+      <!-- right child 1 start -->
+      <div class="right-child-1">
+
+        <!-- right child top start -->
+        <div class="right-child-top">
+
+          <!-- sub right chld 1 start -->
+          <div class="sub-right-child-top-1">
+              <img src="./Images/profile-black.png" alt="">
+              <div class="admin">
+                <p class="user-name">USER NAME</p>
+                <p class="user-posi">Admin</p>
+              </div>
+          </div>
+          <!-- sub right child 1 end -->
+
+
+
+          <!-- sub right child 2 start -->
+          <div class="sub-right-child-top-2">
+
+                <p class="amount-detail">Amount Details</p>
+
+                <div class="sub-right-child-top-2-1">
+
+                  <div class="up-down">
+                      <div class="up-down-1">
+                        <p class="total-pur">Total Purchases</p>
+                        <p class="pay-amount">$9,150</p>
+                      </div>
+
+                      <div class="up-down-2">
+                        <p class="percentage positive">+10% 🡱</p>
+                        <p class="previous">Previous 60 Days</p>
+                      </div>
+                  </div>
+
+                  <div class="up-down">
+                      <div class="up-down-1">
+                        <p class="total-pur">28 Days Revenue</p>
+                        <p class="pay-amount">$4,150</p>
+                      </div>
+
+                      <div class="up-down-2">
+                        <p class="percentage negative">+8.6% 🡳</p>
+                        <p class="previous">Previous 28 Days</p>
+                      </div>
+                  </div>
+
+                  <div class="up-down">
+                      <div class="up-down-1">
+                        <p class="total-pur">Orders Aount</p>
+                        <p class="pay-amount">$28,576</p>
+                      </div>
+
+                      <div class="up-down-2">
+                        <p class="percentage negative">+8.6% 🡳</p>
+                        <p class="previous">Last 90 Days</p>
+                      </div>
+                  </div>
+
+                  <div class="up-down">
+                      <div class="up-down-1">
+                        <p class="total-pur">Total Orders</p>
+                        <p class="pay-amount">6790</p>
+                      </div>
+
+                      <div class="up-down-2">
+                        <p class="percentage"></p>
+                        <p class="previous">Last 60 Days</p>
+                      </div>
+                  </div>
+
+                </div>
+
+          </div>
+          <!-- sub right child 2 end  -->
+
+        </div>
+        <!-- right child top end -->
+
+
+
+        <!-- right child bottom start -->
+        <div class="right-child-bottom">
+
+          <!-- right child child bottom 1 start -->
+          <div class="right-child-bottom-1">
+
+            <div class="banner">
+                  <div class="first-chart-wrapper">
+                    <canvas id="myBarChart"></canvas>
+                </div>
+            </div>
+
+            <div class="banner1">
+                  <div class="sub-banner1">
+                      <div class="chart-wrapper">
+                        <canvas id="myDonutChart"></canvas>
+                      </div>
+                      <div class="sub-banner1-1">
+                        <p class="banner-title">Title</p>
+                        <p class="banner-content"> consectetur dicta sit quibusdam ab sed vitae, voluptas sunt? Veritatis architecto magnam vel nobis, esse earum.</p>
+                      </div>
+                  </div>
+
+                  <div class="sub-banner1">
+                      <div class="chart-wrapper">
+                        <canvas id="myDonutChart1"></canvas>
+                      </div>
+                      <div class="sub-banner1-1">
+                        <p class="banner-title">Title</p>
+                        <p class="banner-content"> consectetur dicta sit quibusdam ab sed vitae, voluptas sunt? Veritatis architecto magnam vel nobis, esse earum.</p>
+                      </div>
+                  </div>
+            </div>
+
+          </div>
+          <!-- right child child bottom 1 end -->
+
+          
+          
+
+
+          <!-- right child bottom 2 start -->
+           <div class="right-child-bottom-2">
+
+
+            <div class="calendar">
+              <div class="calendar-header">
+                <button id="prev">&#10094;</button>
+                <div id="month-year"></div>
+                <button id="next">&#10095;</button>
+              </div>
+              <table>
+                <thead>
+                  <tr>
+                    <th>M</th><th>T</th><th>W</th><th>T</th>
+                    <th>F</th><th>S</th><th>S</th>
+                  </tr>
+                </thead>
+                <tbody id="calendar-body"></tbody>
+              </table>
+            </div>
+
+            <script src="calendar.js"></script>
+
+
+            
+            <div class="activities">
+                <h3>Activities</h3>
+
+                <div class="activity">
+                    <p><strong>Ahtisham Niaz</strong> Changed his picture</p>
+                    <div class="activity-details">
+                        <span>June 25, 2023 Thursday</span>
+                        <span>12:34 am</span>
+                    </div>
+                </div>
+
+                <div class="activity">
+                    <p><strong>Ahtisham Niaz</strong> Changed his Account no.</p>
+                    <div class="activity-details">
+                        <span>June 25, 2023 Thursday</span>
+                        <span>12:34 am</span>
+                    </div>
+                </div>
+
+                <div class="activity">
+                    <p><strong>Ahtisham Niaz</strong> Changed his picture</p>
+                    <div class="activity-details">
+                        <span>June 25, 2023 Thursday</span>
+                        <span>12:34 am</span>
+                    </div>
+                </div>
+
+                <div class="activity">
+                    <p><strong>Ahtisham Niaz</strong> Changed his picture</p>
+                    <div class="activity-details">
+                        <span>June 25, 2023 Thursday</span>
+                        <span>12:34 am</span>
+                    </div>
+                </div>
+
+                <div class="activity">
+                    <p><strong>Ahtisham Niaz</strong> Changed his picture</p>
+                    <div class="activity-details">
+                        <span>June 25, 2023 Thursday</span>
+                        <span>12:34 am</span>
+                    </div>
+                </div>
+
+                <div class="activity">
+                    <p><strong>Ahtisham Niaz</strong> Changed his picture</p>
+                    <div class="activity-details">
+                        <span>June 25, 2023 Thursday</span>
+                        <span>12:34 am</span>
+                    </div>
+                </div>
+            </div>
+
+          </div>
+          <!-- right child bottom 2 end -->
+
+
+        </div>
+
+      </div>  
+      <!-- right child 1 end -->
+
+    </div>
+    <!-- child 1 end -->
+
+
+
+    <!-- footer start -->
+    <div class="footer">
+      <p>©Copy Rights NSKC ACADEMY 2024</p>
+      <p><a href="">FAQ </a> - <a href=""> TERMS</a></p>
+    </div>
+    <!-- footer end -->
+
+  </div>
+  <!-- parent end -->
+    
+  
+</body>
+<!-- <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script> -->
+
+
+<script>
+  const dateElement = document.getElementById('date');
+  const mobile_dateElement = document.getElementById('mobile-date');
+  const now = new Date();
+  const options = { year: 'numeric', month: 'long', day: 'numeric' };
+  dateElement.textContent = now.toLocaleDateString('en-US', options);
+  mobile_dateElement.textContent = now.toLocaleDateString('en-US', options);
+</script>
+
+
+
+<script>
+function updateDateTime() {
+  const now = new Date();
+  const time = now.toLocaleTimeString('en-US', {
+    hour: '2-digit',
+    minute: '2-digit',
+  });
+  const date = now.toLocaleDateString('en-US', {
+    year: 'numeric',
+    month: 'long',
+    day: 'numeric'
+  });
+  document.getElementById('datetime').textContent = `${time}, ${date}`;
+}
+
+setInterval(updateDateTime, 1000);
+updateDateTime(); // Run once at start
+</script>
+
+
+
+
+<script>
+    new Chart(document.getElementById('myBarChart'), {
+      type: 'bar',
+      data: {
+        labels: ['Red', 'Blue', 'Yellow', 'Green', 'Purple', 'Orange'],
+        datasets: [{
+          label: 'Votes',
+          data: [12, 19, 3, 5, 2, 3],
+          backgroundColor: [
+            '#ff6384',
+            '#36a2eb',
+            '#ffce56',
+            '#4bc0c0',
+            '#9966ff',
+            '#ff9f40'
+          ],
+          borderWidth: 1
+        }]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false, // let CSS control sizing
+        plugins: {
+          legend: {
+            display: false // hide legend since each bar has a label
+          }
+        },
+        scales: {
+          y: {
+            beginAtZero: true,
+            ticks: {
+              stepSize: 5
+            }
+          }
+        }
+      }
+    });
+  </script>
+
+
+
+<script>
+    const ctx = document.getElementById('myDonutChart');
+    const cty = document.getElementById('myDonutChart1');
+
+    new Chart(ctx, {
+      type: 'doughnut',
+      data: {
+        labels: ['Yellow', 'Green'],
+        datasets: [{
+          data: [30, 20],
+          backgroundColor: ['#ffce56', '#4bc0c0']
+        }]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false, // chart fills container
+        plugins: {
+          legend: {
+            position: 'false' // always at bottom (mobile-friendly)
+          }
+        },
+        cutout: '65%' // donut thickness
+      }
+    });
+
+
+
+    new Chart(cty, {
+      type: 'doughnut',
+      data: {
+        labels: ['Red', 'Blue'],
+        datasets: [{
+          data: [25, 25],
+          backgroundColor: ['#ff6384', '#36a2eb']
+        }]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false, // chart fills container
+        plugins: {
+          legend: {
+            position: 'false' // always at bottom (mobile-friendly)
+          }
+        },
+        cutout: '65%' // donut thickness
+      }
+    });
+  </script>
+
+
+
+</html>
